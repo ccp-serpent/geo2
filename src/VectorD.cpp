@@ -377,7 +377,7 @@ static PyNumberMethods VectorD_as_number = {
 	(unaryfunc)VectorD_neg,	/* nb_negative */
 	nullptr, /* nb_positive */
 	nullptr, /* nb_absolute */
-	nullptr, /* nb_nonzero */
+	nullptr, /* nb_bool */
 	nullptr, /* nb_invert */
 	nullptr, /* nb_lshift */
 	nullptr, /* nb_rshift */
@@ -385,7 +385,7 @@ static PyNumberMethods VectorD_as_number = {
 	nullptr, /* nb_xor */
 	nullptr, /* nb_or */
 	nullptr, /* nb_int */
-	nullptr, /* nb_unused */
+	nullptr, /* nb_reserved */
 	nullptr, /* nb_float */
 	nullptr, /* nb_inplace_add */
 	nullptr, /* nb_inplace_subtract */
@@ -402,7 +402,8 @@ static PyNumberMethods VectorD_as_number = {
 	nullptr, /* nb_inplace_floor_divide */
 	nullptr, /* nb_inplace_true_divide */
 	nullptr, /* nb_index */
-	nullptr /* nb_matrix_multiply */
+	nullptr, /* nb_matrix_multiply */
+	nullptr, /* nb_inplace_matrix_multiply */
 };
 
 static PySequenceMethods VectorD_as_sequence = {
