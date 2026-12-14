@@ -8,6 +8,7 @@
     {
       "kind": "git",
       "repository": "https://github.com/carbonengine/vcpkg-registry.git",
+      "reference": "feature/linux",
       "baseline": "a366f8eff125037d386f7d1ba4cc32c095d12c55",
       "packages": [
         "python3",
@@ -15,7 +16,6 @@
         "tracy",
         "greenlet",
         "ccp-debug-info",
-        "crashpad",
         "zlib"
       ]
     }
