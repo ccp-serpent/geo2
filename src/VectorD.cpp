@@ -397,7 +397,7 @@ static PyNumberMethods VectorD_as_number = {
 	nullptr, /* nb_inplace_and */
 	nullptr, /* nb_inplace_xor */
 	nullptr, /* nb_inplace_or */
-	VectorD_div, /* nb_floor_divide */
+	nullptr, /* nb_floor_divide */
 	VectorD_div, /* nb_true_divide */
 	nullptr, /* nb_inplace_floor_divide */
 	nullptr, /* nb_inplace_true_divide */
